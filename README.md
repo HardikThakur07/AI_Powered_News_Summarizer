@@ -7,11 +7,6 @@
 
 ![Dark Mode](images/Dark%20Theme%202.jpg) 
 
-## Note
-
-Get your free Trial API key from https://cohere.com/ and put it in the file summarizer.py. This trial key is rate limited at 100 calls / minute as per their Official [FAQs](https://cohere.com/pricing).
-
-This repository contains a Python Flask web application for fetching and summarizing news articles from RSS feeds.
 
 Table of Contents:
 - [Features](https://github.com/Quantlight/AI-Powered-News-Summarizer#features)
